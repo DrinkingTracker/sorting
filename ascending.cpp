@@ -41,7 +41,7 @@ void ascending::InsertionSort(vector<float>& array){
     int n = array.size();
 
     for(int i = 1 ; i < n; i++){
-        int key = array[i];
+        float key = array[i];
         int j = i - 1;
 
         while(j >= 0 && array[j] > key){
@@ -49,7 +49,7 @@ void ascending::InsertionSort(vector<float>& array){
             j--;
         }
 
-        key = array[j + 1];
+        array[j + 1] = key;
     }
 }
 // --------------------------------------------------- Merge Sort ------------------------------------------------
