@@ -118,10 +118,10 @@ int ascending::Partition(vector<float>& array, int low, int high){
     for (int j = low; j <= high - 1; j++) {
         if (array[j] <= pivot) {
             i++;
-            std::swap(array[i], array[j]);
+            swap(array[i], array[j]);
         }
     }
-    std::swap(array[i + 1], array[high]);
+    swap(array[i + 1], array[high]);
     return (i + 1);
 }
 
